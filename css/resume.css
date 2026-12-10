@@ -1,0 +1,1904 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+
+body {
+
+    font-family: 'DM Sans', sans-serif;
+
+    background-color: #e5d3c1;
+    color: #21150f;
+
+    line-height: 1.6;
+
+    overflow-x: hidden;
+
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+button {
+    font-family: inherit;
+}
+
+
+ul {
+    list-style-position: inside;
+}
+
+
+
+/* LIGHT MODE */
+
+:root {
+
+    --background: #e5d3c1;
+
+    --text-primary: #21150f;
+
+    --text-secondary: #59483b;
+
+    --heading-color: #a47755;
+
+    --accent: #a47755;
+
+    --accent-hover: #79502f;
+
+    --divider: #a98469;
+
+    --footer-bg: #301c17;
+
+    --footer-text: #f6eee6;
+
+    --navbar-bg: #e5d3c1;
+
+    --button-bg: #754323;
+
+    --button-text: #ffffff;
+
+    --timeline: #a47755;
+
+    --card-bg: rgba(255, 255, 255, 0.12);
+
+}
+
+
+/* DARK MODE */
+
+body.dark-mode {
+
+    --background: #160c09;
+
+    --text-primary: #f3e9df;
+
+    --text-secondary: #d0c1b5;
+
+    --heading-color: #d6a078;
+
+    --accent: #d6a078;
+
+    --accent-hover: #e7b78e;
+
+    --divider: #8d6348;
+
+    --footer-bg: #301c17;
+
+    --footer-text: #f6eee6;
+
+    --navbar-bg: #160c09;
+
+    --button-bg: #e4a86d;
+
+    --button-text: #21150f;
+
+    --timeline: #d6a078;
+
+    --card-bg: rgba(255, 255, 255, 0.035);
+
+}
+
+
+/* APPLY THEME VARIABLES */
+
+body {
+    background-color: var(--background);
+    color: var(--text-primary);
+}
+
+
+
+.header {
+
+    width: 100%;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    background-color: var(--navbar-bg);
+
+    transition: background-color 0.4s ease;
+
+}
+
+
+.navbar {
+
+    width: 100%;
+    max-width: 1600px;
+
+    min-height: 90px;
+
+    margin: auto;
+
+    padding: 12px 5%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: 'Great Vibes', cursive;
+
+    font-size: 29px;
+
+    line-height: 0.95;
+
+    color: var(--text-primary);
+
+    min-width: 125px;
+
+    transition: color 0.3s ease;
+
+}
+
+
+.logo:hover {
+
+    transform: translateY(-2px);
+
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 34px;
+
+    list-style: none;
+
+}
+
+
+.nav-link {
+
+    position: relative;
+
+    display: inline-block;
+
+    padding: 10px 0;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+    transition: color 0.3s ease;
+
+}
+
+
+.nav-link::after {
+
+    content: '';
+
+    position: absolute;
+
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 3px;
+
+    background-color: var(--accent);
+
+    transition: width 0.3s ease;
+
+}
+
+
+.nav-link:hover::after,
+.nav-link.active::after {
+
+    width: 100%;
+
+}
+
+
+.nav-link:hover {
+
+    color: var(--accent);
+
+}
+
+
+/* NAVIGATION ACTIONS */
+
+.nav-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+/* THEME BUTTON */
+
+.theme-toggle {
+
+    width: 56px;
+    height: 50px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background-color: var(--button-bg);
+
+    color: var(--button-text);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+
+}
+
+
+.theme-toggle:hover {
+
+    transform: rotate(10deg) scale(1.06);
+
+}
+
+
+.theme-icon {
+
+    font-size: 27px;
+
+    line-height: 1;
+
+}
+
+
+/* SPECIAL PAGE BUTTON */
+
+.special-page-btn {
+
+    min-width: 220px;
+
+    padding: 13px 25px;
+
+    text-align: center;
+
+    border-radius: 35px;
+
+    background-color: #a17d6c;
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+
+}
+
+
+.special-page-btn:hover {
+
+    background-color: var(--accent);
+
+    transform: translateY(-3px);
+
+}
+
+
+.resume-main {
+
+    width: 100%;
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+    padding: 25px 5% 65px;
+
+}
+
+
+.resume-title-section {
+
+    margin-bottom: 28px;
+
+    animation: fadeInUp 0.7s ease both;
+
+}
+
+
+.resume-page-title {
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(32px, 3vw, 43px);
+
+    font-weight: 600;
+
+    font-style: italic;
+
+    color: var(--text-primary);
+
+    line-height: 1.3;
+
+    margin-bottom: 7px;
+
+}
+
+
+.resume-title-underline {
+
+    width: 145px;
+
+    height: 3px;
+
+    background-color: var(--accent);
+
+    border-radius: 5px;
+
+}
+
+
+.resume-profile {
+
+    margin-bottom: 25px;
+
+    animation: fadeInUp 0.8s ease both;
+
+}
+
+
+.resume-name {
+
+    color: var(--heading-color);
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+
+    margin-bottom: 1px;
+
+}
+
+
+.resume-position {
+
+    font-size: 17px;
+
+    font-weight: 500;
+
+    color: var(--text-primary);
+
+}
+
+
+.resume-field {
+
+    font-size: 16px;
+
+    color: var(--text-primary);
+
+}
+
+
+.resume-divider {
+
+    width: 100%;
+
+    height: 1.5px;
+
+    background-color: var(--divider);
+
+    margin: 28px 0;
+
+    opacity: 0.85;
+
+}
+
+
+.resume-section {
+
+    width: 100%;
+
+    margin-bottom: 0;
+
+    animation: fadeInUp 0.7s ease both;
+
+}
+
+
+.resume-section-heading {
+
+    margin-bottom: 18px;
+
+}
+
+
+.resume-section-title {
+
+    color: var(--heading-color);
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+    line-height: 1.35;
+
+    margin-bottom: 2px;
+
+}
+
+
+.resume-section-subtitle {
+
+    color: var(--text-secondary);
+
+    font-size: 14px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+}
+
+
+
+.career-objective-text {
+
+    width: 100%;
+
+    max-width: 1050px;
+
+    margin: 22px auto 0;
+
+    font-size: 16px;
+
+    line-height: 1.65;
+
+    text-align: justify;
+
+    color: var(--text-primary);
+
+}
+
+
+
+.education-timeline {
+
+    position: relative;
+
+    margin-top: 25px;
+
+    margin-left: 15px;
+
+    padding-left: 28px;
+
+}
+
+
+/* VERTICAL TIMELINE LINE */
+
+.education-timeline::before {
+
+    content: '';
+
+    position: absolute;
+
+    top: 8px;
+    bottom: 12px;
+
+    left: 6px;
+
+    width: 2px;
+
+    background-color: var(--timeline);
+
+    opacity: 0.8;
+
+}
+
+
+/* EDUCATION ITEM */
+
+.education-item {
+
+    position: relative;
+
+    margin-bottom: 28px;
+
+    padding-bottom: 0;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.education-item:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* TIMELINE DOT */
+
+.education-marker {
+
+    position: absolute;
+
+    top: 4px;
+
+    left: -28px;
+
+    width: 13px;
+    height: 13px;
+
+    border-radius: 50%;
+
+    background-color: var(--text-primary);
+
+    border: 2px solid var(--background);
+
+    z-index: 2;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+
+}
+
+
+.education-item:hover .education-marker {
+
+    transform: scale(1.35);
+
+    background-color: var(--accent);
+
+}
+
+
+/* EDUCATION CONTENT */
+
+.education-content {
+
+    width: 100%;
+
+}
+
+
+.education-degree {
+
+    color: var(--heading-color);
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+}
+
+
+.education-school {
+
+    font-size: 16px;
+
+    color: var(--text-primary);
+
+    line-height: 1.4;
+
+}
+
+
+.education-date {
+
+    font-size: 15px;
+
+    color: var(--text-primary);
+
+    margin-bottom: 13px;
+
+}
+
+
+.education-description {
+
+    max-width: 950px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    color: var(--text-primary);
+
+}
+
+
+/* =========================================================
+   11. TECHNICAL EXPERTISE
+========================================================= */
+
+
+.technical-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 65px;
+
+    row-gap: 30px;
+
+    padding: 5px 30px;
+
+}
+
+
+.technical-item {
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.technical-item:hover {
+
+    transform: translateX(4px);
+
+}
+
+
+.technical-category {
+
+    color: var(--heading-color);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin-bottom: 5px;
+
+}
+
+
+.technical-list {
+
+    padding-left: 20px;
+
+    list-style-type: disc;
+
+}
+
+
+.technical-list li {
+
+    color: var(--text-primary);
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+}
+
+
+
+.projects-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 24px;
+
+    padding: 5px 30px;
+
+}
+
+
+.project-item {
+
+    width: 100%;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+
+}
+
+
+.project-item:hover {
+
+    transform: translateX(5px);
+
+}
+
+
+.project-name {
+
+    color: var(--heading-color);
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+    line-height: 1.4;
+
+    margin-bottom: 1px;
+
+}
+
+
+.project-status {
+
+    font-size: 15px;
+
+    color: var(--text-primary);
+
+}
+
+
+.project-technologies {
+
+    font-size: 15px;
+
+    color: var(--text-primary);
+
+    margin-bottom: 12px;
+
+}
+
+
+.project-description {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+
+    color: var(--text-primary);
+
+}
+
+
+
+.achievements-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+    padding: 5px 30px;
+
+}
+
+
+.achievement-item {
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.achievement-item:hover {
+
+    transform: translateX(5px);
+
+}
+
+
+.achievement-name {
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: var(--text-primary);
+
+    line-height: 1.5;
+
+}
+
+
+.achievement-description {
+
+    font-size: 15px;
+
+    line-height: 1.55;
+
+    color: var(--text-primary);
+
+}
+
+
+
+.competencies-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    padding: 8px 12px;
+
+}
+
+
+.competency-item {
+
+    font-size: 15.5px;
+
+    line-height: 1.6;
+
+    color: var(--text-primary);
+
+}
+
+
+.competency-item strong {
+
+    font-weight: 800;
+
+    color: var(--text-primary);
+
+}
+
+
+
+.career-target {
+
+    padding: 5px 30px;
+
+    margin-bottom: 23px;
+
+}
+
+
+.career-target p {
+
+    font-size: 16px;
+
+    color: var(--text-primary);
+
+}
+
+
+.career-target strong {
+
+    font-weight: 800;
+
+}
+
+
+.future-career-description {
+
+    padding: 0 30px;
+
+    max-width: 1100px;
+
+    font-size: 15.5px;
+
+    line-height: 1.65;
+
+    color: var(--text-primary);
+
+}
+
+
+
+
+.contact-details {
+
+    padding: 0 30px;
+
+}
+
+
+.contact-item {
+
+    font-size: 15.5px;
+
+    line-height: 1.6;
+
+    color: var(--text-primary);
+
+}
+
+
+.contact-item a {
+
+    color: #3567a5;
+
+    text-decoration: underline;
+
+    text-underline-offset: 3px;
+
+    transition: color 0.3s ease;
+
+}
+
+
+body.dark-mode .contact-item a {
+
+    color: #83aeea;
+
+}
+
+
+.contact-item a:hover {
+
+    color: var(--accent);
+
+}
+
+
+
+.professional-summary {
+
+    padding: 0 30px;
+
+    max-width: 1150px;
+
+    font-size: 15.5px;
+
+    line-height: 1.7;
+
+    text-align: justify;
+
+    color: var(--text-primary);
+
+}
+
+
+.footer {
+
+    width: 100%;
+
+    background-color: var(--footer-bg);
+
+    color: var(--footer-text);
+
+    padding: 32px 5%;
+
+    transition: background-color 0.4s ease;
+
+}
+
+
+.footer-content {
+
+    width: 100%;
+
+    max-width: 1500px;
+
+    margin: 0 auto;
+
+}
+
+
+.footer-author {
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+}
+
+
+.copyright {
+
+    font-size: 15px;
+
+    line-height: 1.5;
+
+}
+
+
+.footer-quote {
+
+    margin-top: 20px;
+
+    font-size: 15px;
+
+    font-weight: 400;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================================
+   19. HOVER ANIMATIONS
+========================================================= */
+
+
+.resume-section-title {
+
+    transition: color 0.3s ease;
+
+}
+
+
+.resume-section-title:hover {
+
+    color: var(--accent-hover);
+
+}
+
+
+.project-name,
+.education-degree,
+.technical-category,
+.achievement-name {
+
+    transition: color 0.3s ease;
+
+}
+
+
+.project-item:hover .project-name,
+.education-item:hover .education-degree,
+.technical-item:hover .technical-category,
+.achievement-item:hover .achievement-name {
+
+    color: var(--accent-hover);
+
+}
+
+
+
+@keyframes fadeInUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+.resume-title-section {
+
+    animation: fadeInUp 0.6s ease both;
+
+}
+
+
+.resume-profile {
+
+    animation: fadeInUp 0.8s ease both;
+
+}
+
+
+.resume-section {
+
+    animation: fadeIn 0.9s ease both;
+
+}
+
+
+
+@media screen and (max-width: 1024px) {
+
+
+    .navbar {
+
+        padding: 12px 4%;
+
+        gap: 15px;
+
+    }
+
+
+    .nav-links {
+
+        gap: 20px;
+
+    }
+
+
+    .nav-link {
+
+        font-size: 14px;
+
+    }
+
+
+    .special-page-btn {
+
+        min-width: 170px;
+
+        padding: 12px 16px;
+
+        font-size: 14px;
+
+    }
+
+
+    .technical-grid {
+
+        column-gap: 35px;
+
+    }
+
+
+    .resume-main {
+
+        padding-left: 5%;
+
+        padding-right: 5%;
+
+    }
+
+}
+
+
+/* 
+    RESPONSIVE DESIGN - MOBILE NAVIGATION
+ */
+
+
+@media screen and (max-width: 768px) {
+
+
+    .navbar {
+
+        min-height: auto;
+
+        padding: 15px 5%;
+
+        flex-wrap: wrap;
+
+        row-gap: 12px;
+
+    }
+
+
+    .logo {
+
+        font-size: 25px;
+
+        min-width: 90px;
+
+    }
+
+
+    .nav-links {
+
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        gap: clamp(12px, 4vw, 28px);
+
+        overflow-x: auto;
+
+        padding-bottom: 5px;
+
+    }
+
+
+    .nav-link {
+
+        font-size: 13px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .nav-actions {
+
+        gap: 10px;
+
+    }
+
+
+    .theme-toggle {
+
+        width: 42px;
+
+        height: 40px;
+
+    }
+
+
+    .theme-icon {
+
+        font-size: 22px;
+
+    }
+
+
+    .special-page-btn {
+
+        min-width: auto;
+
+        padding: 10px 15px;
+
+        font-size: 12px;
+
+    }
+
+
+    .resume-main {
+
+        padding: 25px 6% 45px;
+
+    }
+
+
+    .resume-page-title {
+
+        font-size: 34px;
+
+    }
+
+
+    .resume-name {
+
+        font-size: 19px;
+
+    }
+
+
+    .resume-section-title {
+
+        font-size: 19px;
+
+    }
+
+
+    .career-objective-text {
+
+        text-align: left;
+
+    }
+
+
+    .technical-grid {
+
+        column-gap: 25px;
+
+        padding: 5px 15px;
+
+    }
+
+
+    .projects-list,
+    .achievements-list {
+
+        padding-left: 18px;
+
+        padding-right: 18px;
+
+    }
+
+
+    .competencies-list {
+
+        padding-left: 10px;
+
+        padding-right: 10px;
+
+    }
+
+
+    .career-target,
+    .future-career-description,
+    .contact-details,
+    .professional-summary {
+
+        padding-left: 18px;
+
+        padding-right: 18px;
+
+    }
+
+
+    .footer {
+
+        padding: 28px 6%;
+
+    }
+
+}
+
+
+/* =========================================================
+   23. RESPONSIVE DESIGN - SMALL MOBILE PHONES
+========================================================= */
+
+
+@media screen and (max-width: 480px) {
+
+
+    body {
+
+        font-size: 14px;
+
+    }
+
+
+    .navbar {
+
+        padding: 12px 5%;
+
+    }
+
+
+    .logo {
+
+        font-size: 22px;
+
+        min-width: 75px;
+
+    }
+
+
+    .nav-links {
+
+        gap: 17px;
+
+        justify-content: flex-start;
+
+        scrollbar-width: none;
+
+    }
+
+
+    .nav-links::-webkit-scrollbar {
+
+        display: none;
+
+    }
+
+
+    .nav-link {
+
+        font-size: 12px;
+
+    }
+
+
+    .nav-actions {
+
+        gap: 8px;
+
+    }
+
+
+    .theme-toggle {
+
+        width: 35px;
+
+        height: 35px;
+
+        border-radius: 8px;
+
+    }
+
+
+    .theme-icon {
+
+        font-size: 19px;
+
+    }
+
+
+    .special-page-btn {
+
+        font-size: 10px;
+
+        padding: 9px 11px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .resume-main {
+
+        padding: 20px 6% 40px;
+
+    }
+
+
+    .resume-title-section {
+
+        margin-bottom: 23px;
+
+    }
+
+
+    .resume-page-title {
+
+        font-size: 30px;
+
+    }
+
+
+    .resume-title-underline {
+
+        width: 115px;
+
+        height: 2px;
+
+    }
+
+
+    .resume-name {
+
+        font-size: 16px;
+
+    }
+
+
+    .resume-position {
+
+        font-size: 13px;
+
+    }
+
+
+    .resume-field {
+
+        font-size: 12px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .resume-divider {
+
+        margin: 22px 0;
+
+        height: 1px;
+
+    }
+
+
+    .resume-section-title {
+
+        font-size: 16px;
+
+    }
+
+
+    .resume-section-subtitle {
+
+        font-size: 11px;
+
+    }
+
+
+    .resume-section-heading {
+
+        margin-bottom: 14px;
+
+    }
+
+
+    .career-objective-text {
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+        margin-top: 15px;
+
+    }
+
+
+    .education-timeline {
+
+        margin-left: 9px;
+
+        padding-left: 22px;
+
+        margin-top: 18px;
+
+    }
+
+
+    .education-timeline::before {
+
+        left: 5px;
+
+        width: 1.5px;
+
+    }
+
+
+    .education-marker {
+
+        left: -22px;
+
+        width: 11px;
+
+        height: 11px;
+
+    }
+
+
+    .education-item {
+
+        margin-bottom: 22px;
+
+    }
+
+
+    .education-degree {
+
+        font-size: 13px;
+
+    }
+
+
+    .education-school {
+
+        font-size: 12px;
+
+    }
+
+
+    .education-date {
+
+        font-size: 11px;
+
+        margin-bottom: 9px;
+
+    }
+
+
+    .education-description {
+
+        font-size: 11px;
+
+        line-height: 1.55;
+
+    }
+
+
+    .technical-grid {
+
+        column-gap: 12px;
+
+        row-gap: 22px;
+
+        padding: 5px 12px;
+
+    }
+
+
+    .technical-category {
+
+        font-size: 12px;
+
+    }
+
+
+    .technical-list {
+
+        padding-left: 14px;
+
+    }
+
+
+    .technical-list li {
+
+        font-size: 11px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .projects-list {
+
+        padding: 5px 15px;
+
+        gap: 20px;
+
+    }
+
+
+    .project-name {
+
+        font-size: 12px;
+
+    }
+
+
+    .project-status,
+    .project-technologies {
+
+        font-size: 11px;
+
+    }
+
+
+    .project-technologies {
+
+        margin-bottom: 8px;
+
+    }
+
+
+    .project-description {
+
+        font-size: 11px;
+
+        line-height: 1.55;
+
+    }
+
+
+    .achievements-list {
+
+        padding: 5px 15px;
+
+        gap: 19px;
+
+    }
+
+
+    .achievement-name {
+
+        font-size: 12px;
+
+    }
+
+
+    .achievement-description {
+
+        font-size: 11px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .competencies-list {
+
+        gap: 12px;
+
+        padding: 5px 8px;
+
+    }
+
+
+    .competency-item {
+
+        font-size: 11px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .career-target {
+
+        padding: 3px 15px;
+
+        margin-bottom: 17px;
+
+    }
+
+
+    .career-target p {
+
+        font-size: 12px;
+
+    }
+
+
+    .future-career-description {
+
+        padding: 0 15px;
+
+        font-size: 11px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .contact-details {
+
+        padding: 0 15px;
+
+    }
+
+
+    .contact-item {
+
+        font-size: 11px;
+
+        line-height: 1.6;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    .professional-summary {
+
+        padding: 0 15px;
+
+        font-size: 11px;
+
+        line-height: 1.6;
+
+        text-align: left;
+
+    }
+
+
+    .footer {
+
+        padding: 23px 8%;
+
+    }
+
+
+    .footer-author {
+
+        font-size: 12px;
+
+    }
+
+
+    .copyright {
+
+        font-size: 11px;
+
+    }
+
+
+    .footer-quote {
+
+        font-size: 11px;
+
+        margin-top: 15px;
+
+    }
+
+}
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
+

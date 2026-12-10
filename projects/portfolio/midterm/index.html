@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - MIDTERM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../../css/midterm.css" />
+  <style>
+    /* Fixed card and image placeholder dimensions to prevent auto-resizing */
+    .portfolio-card {
+      width: 100%;
+      height: 264px;
+      min-height: 264px;
+      max-height: 264px;
+      overflow: hidden;
+    }
+
+    .card-media-placeholder {
+      position: relative;
+      width: 205px;
+      min-width: 205px;
+      max-width: 205px;
+      height: 222px;
+      min-height: 222px;
+      max-height: 222px;
+      flex: 0 0 205px;
+      overflow: hidden;
+    }
+
+    .card-media-placeholder img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-content {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="midterm-page">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../../../index.html" class="brand-logo" aria-label="Paylan Dhessa.">
+        <span>Paylan</span>
+        <span>Dhessa.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../../../index.html" class="nav-link">Home</a>
+        <a href="../../../about.html" class="nav-link">About</a>
+        <a href="../../../resume.html" class="nav-link">Resume</a>
+        <a href="../../../skills.html" class="nav-link">Skills</a>
+        <a href="../../../portfolio.html" class="nav-link active">Porfolio</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Toggle light and dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" style="display: none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"></line>
+          </svg>
+        </button>
+
+        <a href="../../../special.html" class="special-page-btn">View Special Page</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MIDTERM PORTFOLIO SECTION -->
+  <main class="midterm-section">
+    <div class="midterm-container">
+      <div class="section-header">
+        <h1 class="section-title">My Portfolio</h1>
+        <div class="title-underline"></div>
+      </div>
+
+      <div class="phase-banner">
+        <span class="phase-badge">MIDTERM</span>
+        <h2 class="phase-subtitle">Exploring Digital Drawing Tools</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Card 1: Swan Illustration -->
+        <article class="portfolio-card">
+          <div class="card-media-placeholder">
+            <img src="../../../assets/images/mid 2.png" alt="Swan Illustration placeholder" width="205" height="222" />
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Swan Illustration</h3>
+            <p class="card-description">
+              A digital drawing of a swan created using Adobe Illustrator. Through this activity, I practiced using vector tools to develop smooth curves, shapes, and recognizable forms.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2: Sleeping Fox – Shape and Line Tools -->
+        <article class="portfolio-card">
+          <div class="card-media-placeholder">
+            <img src="../../../assets/images/mid 1.png" alt="Sleeping Fox – Shape and Line Tools placeholder" width="205" height="222" />
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Sleeping Fox – Shape and Line Tools</h3>
+            <p class="card-description">
+              A digital illustration of a sleeping fox created using Adobe Illustrator's Shape and Line tools. This activity helped me understand how basic shapes and lines can be combined to create recognizable illustrations.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3: Logo Sketching – NEXORA -->
+        <article class="portfolio-card">
+          <div class="card-media-placeholder">
+            <img src="../../../assets/images/mid 3.jpg" alt="Logo Sketching – NEXORA placeholder" width="205" height="222" />
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Logo Sketching – NEXORA</h3>
+            <p class="card-description">
+              A collection of ten different logo sketches developed for a company named NEXORA. Each concept explored different creative directions, symbols, and visual identities for the same brand.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-credit">Build and Design by Dhessa</p>
+      <p class="footer-copyright">&copy; 2026 Dhessa.</p>
+      <p class="footer-quote">"Do your BEST, and GOD will do the rest."</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const htmlElement = document.documentElement;
+      const themeToggleBtn = document.getElementById("theme-toggle");
+      const moonIcon = themeToggleBtn.querySelector(".icon-moon");
+      const sunIcon = themeToggleBtn.querySelector(".icon-sun");
+
+      const savedTheme = localStorage.getItem("theme") || "light";
+      htmlElement.setAttribute("data-theme", savedTheme);
+      updateThemeIcons(savedTheme);
+
+      themeToggleBtn.addEventListener("click", () => {
+        const currentTheme = htmlElement.getAttribute("data-theme");
+        const newTheme = currentTheme === "light" ? "dark" : "light";
+        htmlElement.setAttribute("data-theme", newTheme);
+        localStorage.setItem("theme", newTheme);
+        updateThemeIcons(newTheme);
+      });
+
+      function updateThemeIcons(theme) {
+        if (theme === "dark") {
+          moonIcon.style.display = "none";
+          sunIcon.style.display = "block";
+        } else {
+          moonIcon.style.display = "block";
+          sunIcon.style.display = "none";
+        }
+      }
+
+      const navLinks = document.querySelectorAll(".nav-link");
+      navLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+          navLinks.forEach((item) => item.classList.remove("active"));
+          e.currentTarget.classList.add("active");
+        });
+      });
+    });
+  </script>
+</body>
+</html>
